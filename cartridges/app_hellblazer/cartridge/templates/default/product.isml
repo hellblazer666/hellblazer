@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><isprint value="${product.name}" encoding="htmlcontent" /></title>
+    <link rel="stylesheet" href="<isprint value='${URLUtils.staticURL('/default/css/style.css')}' encoding='off' />" />
+</head>
+<body>
+    <div class="product-details">
+        <h1><isprint value="${product.name}" encoding="htmlcontent" /></h1>
+        <isif condition="${product.image}">
+            <img src="<isprint value='${product.image}' encoding='off' />" alt="<isprint value='${product.name}' encoding='htmlentities' />" />
+        </isif>
+        <p><isprint value="${product.description}" encoding="htmlcontent" /></p>
+        <p class="price"><isprint value="${Resource.msg('label.price','product',null)}" encoding="htmlcontent" /> <isprint value="${Resource.msg('label.currency','product','$')}" encoding="htmlcontent" /><isprint value="${product.price}" encoding="htmlcontent" /></p>
+        <button class="add-to-cart" onclick="addToCart('<isprint value='${product.id}' encoding='htmlentities' />')"><isprint value="${Resource.msg('button.addtocart','product',null)}" encoding="htmlcontent" /></button>
+    </div>
+    <script src="<isprint value='${URLUtils.staticURL('/default/js/script.js')}' encoding='off' />"></script>
+</body>
+</html>

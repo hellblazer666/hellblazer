@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><isprint value="${Resource.msg('page.home.title','hellblazer',null)}" encoding="htmlcontent" /></title>
+    <link rel="stylesheet" href="<isprint value='${URLUtils.staticURL('/default/css/style.css')}' encoding='off' />" />
+</head>
+<body>
+    <header>
+        <h1><isprint value="${Resource.msg('page.home.welcome','hellblazer',null)}" encoding="htmlcontent" /></h1>
+    </header>
+    <main>
+        <section>
+            <h2><isprint value="${Resource.msg('page.home.featured_products','hellblazer',null)}" encoding="htmlcontent" /></h2>
+            <div id="featured-products" class="featured-products">
+                <iscomment>Product components will be rendered here</iscomment>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p><isprint value="${Resource.msg('page.home.copyright','hellblazer',null)}" encoding="htmlcontent" /></p>
+    </footer>
+    <script src="<isprint value='${URLUtils.staticURL('/default/js/script.js')}' encoding='off' />"></script>
+</body>
+</html>

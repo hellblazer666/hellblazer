@@ -1,0 +1,12 @@
+<!-- This file contains a reusable ISML component for rendering product information. -->
+
+<iscomponent>
+    <isdefine name="product" type="Object" />
+    <div class="product">
+        <h2>${product.name}</h2>
+        <p>${product.description}</p>
+        <span class="price">${product.price}</span>
+        <img src="${product.imageUrl}" alt="${product.name}" />
+        <button>Add to Cart</button>
+    </div>
+</iscomponent>
